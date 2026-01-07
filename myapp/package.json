@@ -1,0 +1,21 @@
+{
+  "name": "myapp",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "engines": {
+    "node": "20.x.x"
+  },
+  "scripts": {
+    "start": "node start.js"
+  },
+  "dependencies": {
+    "@sap/xssec": "^4.12.1",
+    "@sap/xsenv": "^3.4.0",
+    "express": "^5.2.1",
+    "passport": "^0.7.0"
+  }
+}

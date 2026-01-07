@@ -1,0 +1,19 @@
+applications:
+  - name: myapp-approuter
+    memory: 128M
+    instances: 1
+    command: npm start
+    buildpacks:
+      - nodejs_buildpack
+    services:
+      - myapp authentication
+    env:
+      TENANT_HOST_PATTERN: "^(.*)-myapp-approuter\\.cfapps\\.ap21\\.hana\\.ondemand\\.com"
+      destinations: >
+        [
+          {
+            "name": "backend",
+            "url": "https://myapp-active-jaguar-kj.cfapps.ap21.hana.ondemand.com",
+            "forwardAuthToken": true
+          }
+        ]
